@@ -1,4 +1,4 @@
-
+import mysql2 from 'mysql2'
 import { Sequelize }  from 'sequelize'
 import 'dotenv/config'
 
@@ -11,6 +11,7 @@ export const dbConn = new Sequelize(
     host: process.env.DB_HOST,
     port:3306,
     dialect: "mysql",
+    dialectModule: mysql2,
     logging: false,
   }
 )
